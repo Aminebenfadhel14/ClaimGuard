@@ -1,5 +1,13 @@
 # ClaimGuard AI
 
+**Version maintained by Amine Ben Fadhel**
+
+This repository includes the NovaRetail demo. Third-party datasets, vendor documents, and detailed benchmark exports are sourced separately.
+
+```powershell
+git clone https://github.com/Aminebenfadhel14/ClaimGuard.git
+```
+
 TEK-UP University · AI Engineering
 Khawla Hawari, Medamine Ben Fadhel, Khalil Ayeb
 
