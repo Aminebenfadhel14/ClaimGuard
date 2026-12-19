@@ -16,8 +16,6 @@ data/policies/POL-*.pdf
 /AI_Engineering_Project_Topics.pdf
 /Cahier_des_charges_ClaimGuard_AI*.pdf
 
-/data/1000_real_company_policies.json
-/data/bitext_1000_customer_queries.json
 /data/legalbench_consumer_clauses.json
 /data/policies/bestbuy_*
 /data/policies/real_lenovo_*

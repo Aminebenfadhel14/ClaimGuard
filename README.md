@@ -2,7 +2,7 @@
 
 **Version maintained by Amine Ben Fadhel**
 
-This repository includes the NovaRetail demo. Third-party datasets, vendor documents, and detailed benchmark exports are sourced separately.
+This repository includes the NovaRetail demo and two external corpora. See [Data sources and licenses](DATA_SOURCES.md) for attribution, permitted uses, and excluded archives.
 
 ```powershell
 git clone https://github.com/Aminebenfadhel14/ClaimGuard.git
